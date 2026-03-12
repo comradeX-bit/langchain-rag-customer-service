@@ -1,0 +1,24 @@
+# Python虚拟�
+venv/
+env/
+*.env
+
+# 缓存文件
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 日志
+*.log
+logs/
+
+# 打包文件
+dist/
+build/
+*.egg-info/
+
+# IDE配置（根据你的编辑器选）
+.idea/
+.vscode/
+*.swp
+*.swo
